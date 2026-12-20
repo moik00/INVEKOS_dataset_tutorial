@@ -148,7 +148,6 @@ def _(data, mo):
     # Show columns with the most missing values first.
     missing.sort_values("Missing values", ascending=False)
 
-    # Show the calculated results as formatted text.
     mo.md(f"**Identical attribute rows:** {data.duplicated().sum():,} additional rows. This check excludes geometry.")
     return
 
